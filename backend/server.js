@@ -9,7 +9,7 @@ app.use(cors());
 const port = 3000;
 
 app.get("/api/v1/products", (_, res) => {
-  console.log("Load velocart products");
+  console.log("Load velocart products via Express Server");
   res.json(products);
 });
 
