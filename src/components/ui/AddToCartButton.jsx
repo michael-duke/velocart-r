@@ -46,7 +46,8 @@ export default function AddToCartButton({
         <span
           key={spinKey}
           className={cn(
-            "inline-flex animate-[spin_0.5s_ease-in-out] items-center transition-transform duration-700",
+            "inline-flex items-center transition-transform duration-700",
+            spinKey > 0 && "animate-[spin_0.5s_ease-in-out]",
           )}
         >
           {icon}
